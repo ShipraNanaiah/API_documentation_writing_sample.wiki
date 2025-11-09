@@ -1,1 +1,1 @@
-Welcome to the API_documentation_writing_sample wiki!
+This is the technical writing portfolio of Vanitha Nanaiah.
