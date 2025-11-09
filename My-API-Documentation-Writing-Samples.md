@@ -20,3 +20,6 @@ This example makes a request to the "Get Octocat" endpoint, which uses the metho
 
     gh api /octocat --method GET
 
+### Using GitHub CLI in GitHub Actions
+>  GitHub CLI can also be used in GitHub Actions workflows.  
+#### Authenticating with an access token 
